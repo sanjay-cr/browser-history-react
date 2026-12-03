@@ -1,0 +1,238 @@
+.browser-history-container {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 50% -18%, rgba(116, 128, 238, 0.13), transparent 42%),
+    #f4f6fb;
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 84px;
+  padding: 16px max(24px, calc((100% - 1040px) / 2));
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(226, 230, 239, 0.85);
+}
+
+.brand-mark {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 auto;
+  place-items: center;
+  color: #fff;
+  background: linear-gradient(145deg, #7784f0, #535fd2);
+  border-radius: 13px;
+  box-shadow: 0 6px 14px rgba(83, 95, 210, 0.22);
+}
+
+.brand-name {
+  margin: 0 0 1px;
+  color: #788398;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.nav-bar h1 {
+  margin: 0;
+  color: #172033;
+  font-size: 19px;
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.35;
+}
+
+.history-content {
+  width: min(100% - 40px, 840px);
+  margin: 54px auto 80px;
+}
+
+.history-panel {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e8ebf2;
+  border-radius: 18px;
+  box-shadow: 0 18px 48px rgba(37, 48, 77, 0.07), 0 2px 6px rgba(37, 48, 77, 0.025);
+}
+
+.history-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 30px 32px 24px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #7783df;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.14em;
+}
+
+.history-heading h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 25px;
+  font-weight: 700;
+  letter-spacing: -0.045em;
+  line-height: 1.25;
+}
+
+.history-subtitle {
+  margin: 7px 0 0;
+  color: #8791a3;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.history-count {
+  flex: 0 0 auto;
+  margin-top: 21px;
+  padding: 7px 11px;
+  color: #6570ce;
+  background: #f0f1ff;
+  border: 1px solid #e6e7ff;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 650;
+}
+
+.search-wrap {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 32px 26px;
+  padding: 0 14px;
+  color: #929bad;
+  background: #f8f9fc;
+  border: 1px solid #e8ebf2;
+  border-radius: 11px;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background 160ms ease;
+}
+
+.search-wrap:focus-within {
+  background: #fff;
+  border-color: #9aa2f0;
+  box-shadow: 0 0 0 3px rgba(91, 104, 223, 0.11);
+}
+
+.search-wrap input {
+  width: 100%;
+  min-height: 46px;
+  padding: 0;
+  color: #29344a;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  font-size: 13px;
+}
+
+.search-wrap input::placeholder {
+  color: #a0a8b7;
+}
+
+.list-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px 11px;
+  color: #8a94a5;
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.history-list ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.history-list li {
+  border-top: 1px solid #eef0f5;
+}
+
+.empty-state {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 32px 20px;
+  color: #8791a3;
+  text-align: center;
+  border-top: 1px solid #eef0f5;
+}
+
+.empty-state-icon {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  margin-bottom: 13px;
+  place-items: center;
+  color: #838de4;
+  background: #f0f1ff;
+  border-radius: 14px;
+}
+
+.empty-state h3 {
+  margin: 0 0 5px;
+  color: #303b51;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 12px;
+}
+
+@media (max-width: 600px) {
+  .nav-bar {
+    min-height: 72px;
+    padding: 14px 20px;
+  }
+
+  .history-content {
+    width: calc(100% - 28px);
+    margin: 26px auto 48px;
+  }
+
+  .history-panel {
+    border-radius: 15px;
+  }
+
+  .history-heading {
+    padding: 24px 20px 20px;
+  }
+
+  .history-heading h2 {
+    font-size: 22px;
+  }
+
+  .history-subtitle {
+    max-width: 225px;
+    font-size: 12px;
+  }
+
+  .history-count {
+    margin-top: 21px;
+    padding: 6px 9px;
+    font-size: 10px;
+  }
+
+  .search-wrap {
+    margin: 0 20px 23px;
+  }
+
+  .list-caption {
+    padding: 0 20px 10px;
+  }
+}
